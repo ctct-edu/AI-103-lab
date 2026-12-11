@@ -73,6 +73,7 @@ pip install -r requirements.txt
 | `azure-identity` | Azure 認証 |
 | `azure-ai-projects==2.0.0b4` | Azure AI Foundry SDK |
 | `openai` | OpenAI クライアント |
+| `httpx` | HTTP クライアント（`azure-ai-projects==2.0.0b4` が内部で使用） |
 
 ---
 

@@ -110,7 +110,7 @@ az --version
 | 03 | `generate-speech`、`transcribe-speech` | `openai`、`azure-identity`、`playsound3` |
 | 04 | `voice-mail` | `azure-cognitiveservices-speech==1.48.2`、`azure-identity`、`playsound3` |
 | 05 | `speech-client` | `azure-ai-projects==2.0.0b4`、`openai<3`、`azure-identity` |
-| 06 | `chat-client` | `aiohttp`、`pyaudio`（手順書の追加パッケージ: `azure-ai-voicelive`、`azure-ai-projects`） |
+| 06 | `chat-client` | `azure-ai-voicelive==1.3.1`、`azure-identity`、`aiohttp`、`pyaudio` |
 | 07 | `translators` | `azure-ai-translation-text==1.0.1`、`azure-cognitiveservices-speech==1.48.2` |
 
 ---

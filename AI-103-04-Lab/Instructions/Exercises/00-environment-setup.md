@@ -116,7 +116,7 @@ az --version
 | 02 | `Python` | `openai`、`azure-identity`、`requests` |
 | 03 | `Python` | `azure-ai-contentunderstanding`、`azure-identity` |
 | 04 | （Python コードなし。ポータル中心） | ― |
-| 05 | `Python` | `python-dotenv`（手順書の追加パッケージ: `azure-ai-contentunderstanding`） |
+| 05 | `Python` | `azure-ai-contentunderstanding==1.1.0`、`python-dotenv` |
 | 06 | `Python` | `azure-search-documents==11.6.0` |
 
 ---
